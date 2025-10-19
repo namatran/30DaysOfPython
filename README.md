@@ -1,6 +1,6 @@
 # 30 Days of Python - Learning Journey
 
-This repository documents my coding progress through the 30 Days of Python challenge.
+This repository documents my coding progress through the 30 Days of Python challenge. Really I the value I want to get out of this is to become a problem solver who happens to use code. I am also skimming through content that's not as important and skipping content I already know.
 
 ## Projects Completed
 
