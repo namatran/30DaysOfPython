@@ -1,0 +1,1 @@
+Learned that string removes front and end trailing characters
